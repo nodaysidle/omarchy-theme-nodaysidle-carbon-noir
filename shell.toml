@@ -76,3 +76,8 @@ text             = "#E2E8F0"
 border           = "#334155"
 border-alpha     = 0.70
 fill             = "#38BDF8"
+
+[corgi]
+accent = "#CBD5E1"
+warm   = "#FBBF24"
+hot    = "#F43F5E"
