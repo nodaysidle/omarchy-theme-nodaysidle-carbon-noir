@@ -21,7 +21,8 @@ Anchored in a forged graphite and pitch void ground with liquid platinum and sur
 | **Laser Cyan** | `#38BDF8` | Focus points, active indicators, connected beacons |
 | **Cold Titanium** | `#94A3B8` | Secondary labels, directory trees, telemetry stats |
 | **Frost White** | `#F8FAFC` | Razor-sharp typography (JetBrains Mono Nerd Font) |
-| **Forged Slate** | `#475569` | Hairline borders, structural grids, comments |
+| **Forged Slate** | `#475569` | Hairline borders, structural grids |
+| **Forged Slate Dim** | `#667A97` | Code comments, dim text (AA 4.52:1) |
 
 ---
 

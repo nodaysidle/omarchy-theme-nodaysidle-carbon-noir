@@ -9,7 +9,7 @@ theme[hi_fg]="#FFFFFF"
 theme[selected_bg]="#1E293B"
 theme[selected_fg]="#38BDF8"
 
-theme[inactive_fg]="#475569"
+theme[inactive_fg]="#667A97"
 theme[graph_text]="#94A3B8"
 theme[meter_bg]="#050607"
 theme[proc_misc]="#C084FC"
